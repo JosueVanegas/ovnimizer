@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 import { Toaster } from '@/components/ui/sonner'
-import { FloatingCow } from '@/components/FloatingCow'
+import { AlienBackground } from '@/components/AlienBackground'
 import { CommandPalette } from '@/components/CommandPalette'
 import { ShortcutsModal } from '@/components/ShortcutsModal'
 import { routing } from '@/i18n/routing'
@@ -42,7 +42,7 @@ export default async function LocaleLayout({
 
   return (
     <NextIntlClientProvider messages={messages}>
-      <FloatingCow />
+      <AlienBackground />
       <CommandPalette />
       <ShortcutsModal />
       {children}
