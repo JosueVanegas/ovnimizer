@@ -486,10 +486,8 @@ export function AlienBackground() {
       ctx!.clearRect(0, 0, w, h);
       drawNebula(t);
       drawStars(t, dt);
-      if (!reduceMotion) {
-        drawMeteors(t, dt);
-        updateUfo(t);
-      }
+      drawMeteors(t, dt);
+      updateUfo(t);
       raf = requestAnimationFrame(frame);
     }
 
